@@ -1,0 +1,57 @@
+
+
+                              ssssssXXsi
+                           rA2irssrr;;X3M5Xi
+                        ri:;is;;rri;;::;ih#G5i
+                      ri,,,;sri;::,,,,::,:XS#Ms
+                     A;,,,:iA3hhh5Xr,....,:;h9G2
+                   Ahi:,,s5MGSSSSGHM3s:....,:h9S3
+                  3Si;.rhGGGSSGGSGGGHMhs....,:M9#5
+                 2SX;.rMGSSSGGGGHGGGGHHhs....,,HBGX
+                rM3;.,3GSSSGGGGHGGGGSGHhh;.....r#9h
+                5S:..;hHHHGGGGGGSGM5AA5hMh;.....59SA
+               sH5...XMHGSSSGGGM3r;rA5525Mhi....,S#Mi
+               5#i...AMHh2rs5hMh52X222253HHM,....39SA
+               MH....X3;iriis5MHh2s5is55HGGHA....i99hi
+              rHs....sX223AXs2HSHh2AX23HSSGHh:r...GBGA
+              sM,....i3Ar5iXA3H#SMHGGSS##SGHhXX,..5B9h
+              A5;....:MHh523HGH##HMMMGS#SSHM3Xh...XB9Hr
+              25:.....MGSSSSGMH#SGGH5A3MHHMMhhh,..i9BGs
+              hh:.....AG##SS33H225A5h322333MMr;..,:SBGs
+             rMH;.....,HSGHM253AA23335X2hhhHh,,..,,h9GX
+             AHGX......Xh335AA5222MhH525MMMM2.,..::s#SA
+             hSGA......:32A52rsSS99ShhHMhhh5;....:,:HSh
+            XG#HM.......,5hhMhMhhh55hMHM352r..,,..:,X#GA
+            39&MG;:......,233hMM353hMHHhAAi.......,,;5#Mr
+           sGB&GGr;........rA2MHHHMhMM3Xr;;.........,;hG2
+           XGBB#Mi:.........,rs2332XXsiirX;..........,3HMX
+           ih9BB5,...........:rri;;;;rsA52;..........,rS#Ms
+            2HGMi......,.....,X222AXA253h5i...........XASShr
+            sHS5:,.....;.....,s53333333MM5r...........:X5sS3
+            s32i....:..:,.....r233hhhhMMh5s........,...,,29S3r
+           XsA.....,....:....,sA253hhhhh552,........,,..rS99#H5r
+          XMs..,,,,........,,iXA2225555352A;...........i399999#H2r
+         XHX;;.,,.........;riX553353533h35X;......,:.,;:,r3S999#SH2
+        2MGX;:..,,.......;irs23hhHHHHHHh35s:............,;irA5####S5
+      sh522s;i,.......,:iA33hGGHGGHHGHMMhAAr.......,,..AhhrrMh2##9#Mr
+     2G332Xrii..,,,r.2rXX5h3HGHGGGGHHMHM52AA...,,...,,;M5srrXsr5###G2
+    AG#sGMr5Gh:,,.....522hhhHGGSSSGHHHGh25hr,.......,:ii;A2iXHHsAS#Shi
+    39As2hiiM2X:,:....rh53hHHGGSSSGHM3hM3AX;;,..:.:..:;;2HGi5SH;H29#HX
+   iMSsriri,is;;:;...:.X3MHHGGGGSSG52AiXXr::,.....,:255i2MArXrrr55S#S5
+   sG2rAhhiihr,rr:,ir2.::AMhh33MMGSG3As;,,.:irrsr..rhMAsXssiAXXrrrS#Sh
+   AGrXsM3srs3,2:,.sXiA3:;3Ar;iiXHMs::,:2XXiiriM55:i;;sXrr2XHHrssi3#Sh
+   5h5M:ir;:,5s5s2:isXHHAi;;i5Msi32sXhri3A;:ss:2HAiri3r2;r552ssXr5rSSh
+   hh52::r3;;;ish5rrrsG5irir3GHAsXXsHMhsss;MHH;rsssH5si..:;;s:;;2M;MS3
+  rM3AiA5sM2.iiXriAS2ssr2G3XX3X;sssXMGssXsXhS5srsrMHH:r2,:A35;:;22XsS3
+  XHA:rMh2s;.;2XXXGMisssGHHXssiXHH2rrri2ShXsXsrHsiAG5;5h,.;hsi3i::HXS5
+  2Miih;2:,,.iihsshiXH2X3MAsXXi3SHsXsrXGG3XXXrMMMrirrXir;,,::3Mi::hXS2
+  3M2s3i,.AA,.rXXAXAHHMAXXsMSMss5sX5GXrh5Xr3AX3#3;srihXr...:,AXrHr:AG2
+ ihG2Ar;i.:X;.XAAXXsMH2rXrXMSHsAXs3GH5rsssGGMiisis3Mi2sr.r55.:;MMi;XGA
+ sHSXiri3s...:hsrGhsAXr5MAishi;2rrXG3rsrrs3G3iAXs3HH5isA.shi,:;2rsAiHX
+ AGG;sM;XA.i.,3s2H5XXXAHM5rXss5ShssrrX3G5sr5sr22rAG3i:;5..,;3s:::h2iHX
+ 5SSXs3:,..s.,X5s3r:5srMhXsrr;3MSirssXHHMirsrsHHAss;;5;2...2s,ir,Ar3Ms
+;3S#A5;,rX.,:.;3riih33;riisH2;A3rrXMrrMhXrrrrXMSXr;;hh;X,r.,,rh5:;A23i
+rM##Xi:;2X:.:.i3ri:hM3rrriMMH:;;irhh2:irrXHGri3r:iX;M;r::,r,.X5s;r;55;
+XH#9:;5:i;.i;.AsrMirhrX2si2G5:irrrhHX;rrrMGHr:,is53::5r:.s55,,::h2.5A;
+AG#9r3XA...:.:hA;H5issAHhsrrirhhXis2iX3si5GX,i;:25r:i2;i.,s;.,:;hir2X:
+AhMHAA::,i:..,siAXriir235;irr2h5X;i;:A52;i::;52:i;ir.Ari....sAX::sA2s:
