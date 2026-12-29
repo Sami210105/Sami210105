@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/terminal.webp" width="100%" alt="PandaOS terminal: hi ;) sam here. AI/ML and full-stack developer, fourth-year CS engineering student, coffee lover, mind hovers between earth and stars, still figuring out my love for coding, i forget things. a lot. My photo from my portfolio.">
+  <img src="assets/terminal.webp" width="100%" alt="PandaOS terminal: whoami: Samidha Dhawale. Skills: AI/ML and MERN Stack. Contact: https://samidha.dev and samidhadd21@gmail.com. My photo from my portfolio.">
 </p>
 
 I live in React, dabble in ML, and think pixel art is a valid life choice. Computers are the only creatures on this planet that actually listen to me.
@@ -18,8 +18,8 @@ I live in React, dabble in ML, and think pixel art is a valid life choice. Compu
 <p align="center"><strong>Connect with me</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Sami210105/portfolio"><img src="assets/connect-portfolio.png" width="32" height="32" align="middle" alt=""> <code>Portfolio</code></a> &nbsp;&nbsp;
+  <a href="https://samidha.dev"><img src="assets/connect-portfolio.png" width="32" height="32" align="middle" alt=""> <code>Portfolio</code></a> &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/samidha-dhawale-4713b9286/"><img src="assets/connect-linkedin.png" width="32" height="32" align="middle" alt=""> <code>LinkedIn</code></a> &nbsp;&nbsp;
-  <a href="mailto:samidha.dhawale@gmail.com"><img src="assets/connect-gmail.png" width="32" height="32" align="middle" alt=""> <code>Email</code></a> &nbsp;&nbsp;
+  <a href="mailto:samidhadd21@gmail.com"><img src="assets/connect-gmail.png" width="32" height="32" align="middle" alt=""> <code>Email</code></a> &nbsp;&nbsp;
   <a href="https://github.com/Sami210105"><img src="assets/connect-github.png" width="32" height="32" align="middle" alt=""> <code>GitHub</code></a>
 </p>
