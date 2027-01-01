@@ -21,5 +21,4 @@ I live in React, dabble in ML, and think pixel art is a valid life choice. Compu
   <a href="https://samidha.dev"><img src="assets/meadow-connect-portfolio-centered.png" width="82" alt="Portfolio"></a> &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/samidha-dhawale-4713b9286/"><img src="assets/meadow-connect-linkedin-centered.png" width="82" alt="LinkedIn"></a> &nbsp;&nbsp;
   <a href="mailto:samidhadd21@gmail.com"><img src="assets/meadow-connect-gmail-centered.png" width="82" alt="Email"></a> &nbsp;&nbsp;
-  <a href="https://github.com/Sami210105"><img src="assets/meadow-connect-github-centered.png" width="82" alt="GitHub"></a>
 </p>
