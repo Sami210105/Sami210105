@@ -4,10 +4,6 @@
 
 I live in React, dabble in ML, and think pixel art is a valid life choice. Computers are the only creatures on this planet that actually listen to me.
 
-<p>
-  <img src="assets/meadow-tools.webp" width="100%" alt="My pixel-art toolbox: Python, PyTorch, Transformers, RAG, scikit-learn, pandas, React, JavaScript, Node.js and SQL.">
-</p>
-
 `samidha@devbox:~$ ls ~/projects`
 
 <p align="left"><a href="https://github.com/Sami210105/scholar-press"><img src="assets/meadow-folder-scholar-press.webp" width="33.33%" alt="Scholar Press"></a><a href="https://github.com/Sami210105/moodify-ai"><img src="assets/meadow-folder-moodify.webp" width="33.33%" alt="MoodifyAI"></a><a href="https://github.com/Sami210105/bugganizer"><img src="assets/meadow-folder-bugganizer.webp" width="33.34%" alt="Bugganizer"></a></p>
